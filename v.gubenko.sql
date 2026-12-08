@@ -27,7 +27,8 @@ DROP DATABASE IF EXISTS "v.gubenko";
 -- Name: v.gubenko; Type: DATABASE; Schema: -; Owner: -
 --
 
-CREATE DATABASE "v.gubenko" WITH TEMPLATE = template0 ENCODING = 'UTF8' LOCALE_PROVIDER = libc LOCALE = 'Russian_Russia.1251';
+CREATE DATABASE "v.gubenko" WITH TEMPLATE = template0 ENCODING = 'UTF8';
+
 
 
 \unrestrict 4bp5na6ZBGZppgug0vDncaTrfOlWeztkAeOJagvOgebWfvoFM6PtgP8X0cO99iD
